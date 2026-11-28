@@ -173,6 +173,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [pytest-glow-report](https://github.com/godhiraj-code/pytest-glow-report) - Open source (MIT) pytest plugin that writes HTML and JSON reports and keeps run history in SQLite.
 
 ### Test Management
+- [GateGoat](https://gategoat.com) - Hosted MCP server for user acceptance testing: a coding agent sends a person a short checklist for a preview build and reads back pass or fail per step.
 - [Gitoza](https://github.com/gitoza-io/gitoza) - Open-source desktop test and task management that stores tickets, wiki, cases, and runs as Markdown in Git.
 - [Kiwi TCMS](https://github.com/kiwitcms/Kiwi) - Open-source test case management.
 - [qarunbook](https://qarunbook.com) - Free shared test runbook where testers record a pass or fail per platform with screenshots, and an issue marked fixed sends the check back for a retest.
