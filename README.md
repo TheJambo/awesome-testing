@@ -179,6 +179,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [skipper](https://github.com/get-skipper/skipper) - Real-time test execution control via Google Spreadsheet, enabling instant toggle without code changes.
 - [TestLink](https://github.com/TestLinkOpenSourceTRMS/testlink-code) - Open-source test case management system.
 - [Testomatio](https://testomat.io/) - Modern TCMS allowing sync of manual and automated tests.
+- [Testrium](https://github.com/testrium/testrium) - Open-source (Apache-2.0), self-hosted test case management and TestRail alternative, built with Spring Boot and React and deployed with Docker.
 - [wardenIQ](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
 
 ### Test Data Management
