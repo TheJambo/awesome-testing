@@ -102,6 +102,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [ChronoStack](https://github.com/Asmodeus14/ChronoStack) - Open-source CLI that moves time forward across a Docker Compose stack (Postgres, Redis and your services together, no code changes) to test trials, renewals, scheduled jobs and outages in virtual time, with scenarios, seeded simulated users and JUnit reports.
 
 ### Visual Testing
+- [catscan](https://github.com/gatalifeltd/catscan) - Checks app and game screenshots for cut-off, overlapping and untranslated text with on-device OCR on Apple silicon Macs.
 - [Fluxguard](https://fluxguard.com) - Screenshot pixel and DOM change comparisons.
 - [GoodLooks](https://github.com/dashcamio/goodlooks) - AI-powered visual validation for Playwright tests.
 - [Happo](https://happo.io) - Cross-browser screenshot and visual regression testing service, integrates with tools like Storybook, Playwright, and Cypress.
