@@ -259,6 +259,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Robot Framework Solidity Testing Toolkit](https://github.com/jg8481/Robot-Framework-Solidity-Testing-Toolkit) - Robot Framework integration for Solidity testing.
 
 ### Test Automation Frameworks
+- [playwright-qa-skeleton](https://github.com/IgorKoryapin/playwright-qa-skeleton) - A minimal Playwright + TypeScript test skeleton with separate UI and API layers, Page Objects and fixtures.
 - [bareenv](https://github.com/Blasword/bareenv) - Runs a command once per environment combination (unset, empty, invalid) and reports the ones that break.
 - [Bats](https://github.com/bats-core/bats-core) - Bash Automated Testing System.
 - [Jumpstarter](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
