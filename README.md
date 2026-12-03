@@ -113,7 +113,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [VisualCI](https://github.com/DocSpring/visualci) - Visual and snapshot testing for PDFs, screenshots and data snapshots, reviewed by coding agents over MCP.
 - [recheck-web](https://github.com/retest/recheck-web) - Change comparison tool with Golden Masters and "unbreakable Selenium" tests.
 - [Sherlo](https://github.com/sherlo-io/sherlo) - Visual testing platform for React Native Storybook. Captures screenshots on iOS and Android simulators in the cloud and detects visual changes automatically.
-- [wopee.io](https://wopee.io/) - Autonomous visual regression testing platform.
+- [Wopee.io](https://wopee.io/?utm_source=awesome-testing&utm_medium=referral&utm_campaign=directories-2026-12) - AI testing agent for web apps that writes and runs tests in a real browser, with built-in visual regression testing, an MCP server and Playwright code for passing tests.
 - [SmartUI by TestMu AI (formerly LambdaTest)](https://www.testmuai.com/visual-testing-tool/)- AI-Native Visual Testing Tool for Flawless UIs across browsers, apps, websites, and PDFs.
 - [CurlShot](https://curlshot.com) - Screenshot API for capturing baseline and comparison images of web pages in CI as PNG, JPEG, WebP or PDF, with full-page and CSS-selector element capture, device presets and ad/cookie-banner blocking. Free plan available.
 - [cloneproof](https://github.com/pcjansen09-max/cloneproof) - Scores how closely a website clone matches the original (pixels, layout, style, scroll motion) with Playwright and lists the exact differences.
