@@ -274,6 +274,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Time-Provider](https://github.com/jaenyf/time-provider) - JavaScript/TypeScript clock and timer injection with deterministic runtimes, so time-dependent tests run instantly and identically every time.
 
 ### Screen Recording & Session Replays
+- [BugOwl](https://www.getbugowl.com/) - Browser extension that captures a screenshot or recording with the console errors, failing network requests and clicks that led to the bug, then files it to Jira, Linear, Asana or Slack.
 - [Captura](https://github.com/MathewSachin/Captura) - Open-source video recording tool.
 - [DemoCI](https://github.com/devansh2396/democi) - Compiles Playwright flows into interactive HTML product tours, auto-zoom MP4 demo videos, and annotated Markdown guides in CI.
 - [Everframe](https://everframe.dev) - In-app bug reporter for mobile, web and TV apps that attaches an annotated screenshot, console, network, device info and an optional replay of the moments before the bug.
