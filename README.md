@@ -177,6 +177,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [junit-collision-check](https://github.com/sunxiuguo/junit-collision-check) - Offline Python CLI that detects duplicate test identities and conflicting outcomes across JUnit XML reports before CI report ingestion.
 - [Playwright State Lens](https://github.com/aichance/business-ai-recipes/tree/main/tools/playwright-state-lens) - Experimental Playwright helper showing selected browser-storage field changes and step screenshots in one local HTML report.
 - [pytest-glow-report](https://github.com/godhiraj-code/pytest-glow-report) - Open source (MIT) pytest plugin that writes HTML and JSON reports and keeps run history in SQLite.
+- [Supercov](https://github.com/supercorp-ai/supercov) - Open source (MIT) per-test line, branch and MC/DC coverage and mutation testing for the test command a project already runs, in eight languages.
 
 ### Test Management
 - [Gitoza](https://github.com/gitoza-io/gitoza) - Open-source desktop test and task management that stores tickets, wiki, cases, and runs as Markdown in Git.
