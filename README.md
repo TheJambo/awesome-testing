@@ -326,6 +326,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Automation Panda](https://automationpanda.com/)
 - [AI Testing Guide](https://aitestingguide.com/)
 - [TesterPath](https://testerpath.com/)
+- [Testland](https://testland.io/blog)
 - [And others](https://github.com/ChristoWolf/awesome-testing-blogs)
 
 ## Newsletters
