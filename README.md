@@ -301,6 +301,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [test-inventory](https://github.com/Huldoser/test-inventory) - Extract declared tests, states and skip reasons from JavaScript and TypeScript source without running the suite, and compare saved inventories between revisions.
 - [dead-tests](https://github.com/dylanpulver/dead-tests) - Finds tests that never run or can never fail, across Python, Java, Kotlin, C#, PHP, Ruby, Go, Rust and JS/TS.
 - [stale-skips](https://github.com/stavares843/stale-skips) - Open-source (MIT) Playwright reporter and CLI that find skipped and fixme tests whose Jira, Linear or GitHub issue is already resolved, with static scanning for Jest, Vitest, Mocha and Cypress.
+- [unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench) - Zero-dependency Python static pre-flight validator and benchmark suite for checking joint ordering, PD gain/torque caps, decimation, and safety gates on Unitree robot policy bundles before deployment.
 
 
 ## Books
