@@ -291,6 +291,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [rrweb](https://github.com/rrweb-io/rrweb) - Records the DOM and user interactions as a typed JSON event stream and replays them pixel-perfect.
 
 ### Mind Mapping & Documentation
+- [Bug Report Generator](https://microtoolslab-delivery.microtoolslab.workers.dev/store) - Proprietary offline tool for structured bug reports with screenshot annotations, opaque redaction and multiple export formats; free beta available by invitation.
 - [Xmind](http://www.xmind.net/) - Mind mapping tool for documenting test cases and strategies.
 
 ### A/B Testing
