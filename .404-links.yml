@@ -1,2 +1,13 @@
 delay:
     'https://github.com': 500 #Avoiding Github rate limit by delaying the request -> 500ms
+# temp-mail24.com — chronically slow origin, NOT dead: verified live with
+# repeated 200s (TTFB 1.7-14s, cf-cache-status DYNAMIC) on 2026-12-07 after
+# it ETIMEDOUT the gate on 3 consecutive push-run attempts (47799022401).
+# The action exposes no request-timeout knob, so a verified-live-but-slow
+# host flakes permanently; the README entry stays listed, the checker
+# exempts it. Revisit: drop these lines if the site stabilizes; manual
+# audits must catch a future true death (CI no longer will for this host).
+ignore:
+  urls:
+    - https://temp-mail24.com/
+    - https://temp-mail24.com/*
