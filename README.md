@@ -248,6 +248,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [RatedWithAI](https://ratedwithai.com) - AI-powered website accessibility scanner that checks for ADA and WCAG 2.2 compliance with instant actionable audits.
 - [Site Spell Checker](https://sitespellchecker.com) - Crawls a live website and flags spelling and grammar mistakes on every page, each shown in context with its page URL. Free one-page scan; the full-site scan is a one-off $99.
 - [squirrelscan](https://squirrelscan.com) - Audits websites for accessibility, SEO, performance, and security with 260+ rules and returns exact fixes for your coding agent, from the CLI, cloud, or MCP.
+- [TestFi](https://www.testfi.app) - Real people test your iOS app, Android app or website on their own devices and either record the screen while talking aloud or write up what they found. Once five recordings are in, AI builds a UX report with each task timed and the problems ranked by how many testers hit them. Paid per tester ($3.99 written, $5.99 recorded, $12 with the report), no subscription.
 - [VertaaUX CLI](https://github.com/VertaaUX/cli) - UX, accessibility, and conversion audits from the terminal and CI, with score-based quality gates and PR regression detection.
 - [WAVE](https://wave.webaim.org/) - Suite of evaluation tools that helps authors make their web content more accessible to individuals with disabilities.
 
