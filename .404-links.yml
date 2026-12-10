@@ -7,7 +7,18 @@ delay:
 # host flakes permanently; the README entry stays listed, the checker
 # exempts it. Revisit: drop these lines if the site stabilizes; manual
 # audits must catch a future true death (CI no longer will for this host).
+# drengr.dev — NOT dead: verified live 2026-12-10 with HTTP 200 / 16KB real
+# page ("Drengr: software that does the hard part itself") from every UA,
+# including the checker's own; CI itself passed it ✅ 200 the same morning
+# (run 48436344254 attempt 2). Cloudflare in front now 403s only GitHub
+# runner egress: 4 consecutive ❌ on run 48558521942 attempts 1-4
+# (13:40-14:00Z), all other 293 links ✅. Reruns cannot fix a CI-side IP
+# challenge; exempting restores the gate signal. Revisit: drop these lines
+# once runner fetches go green again — manual audits must catch a true
+# death (CI no longer will for this host).
 ignore:
   urls:
     - https://temp-mail24.com/
     - https://temp-mail24.com/*
+    - https://drengr.dev/
+    - https://drengr.dev/*
