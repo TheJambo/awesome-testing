@@ -250,6 +250,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [squirrelscan](https://squirrelscan.com) - Audits websites for accessibility, SEO, performance, and security with 260+ rules and returns exact fixes for your coding agent, from the CLI, cloud, or MCP.
 - [VertaaUX CLI](https://github.com/VertaaUX/cli) - UX, accessibility, and conversion audits from the terminal and CI, with score-based quality gates and PR regression detection.
 - [WAVE](https://wave.webaim.org/) - Suite of evaluation tools that helps authors make their web content more accessible to individuals with disabilities.
+- [WCAGKit Touch Target and Focus Contrast Calculator](https://wcag.packdemo.com/tools/touch-target-and-contrast-checker/) - Free client-side calculator for verifying WCAG 2.2 SC 2.5.8 24x24px target size spacing and SC 1.4.11 / 2.4.13 focus ring contrast, with copyable CSS fixes and no login required.
 
 ### Performance & Load Testing
 - [Yslow](http://yslow.org/) - Analyze web page performance based on Yahoo!'s rules.
