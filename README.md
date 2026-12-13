@@ -199,6 +199,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [wardenIQ](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
 
 ### Test Data Management
+- [CSV Import Contract Lab](https://github.com/RIchard-coe/csv-import-contract-lab) - Synthetic CSV fixtures with explicit accept/reject outcomes for testing import policies, including duplicate headers, row widths, BOM and quoted newlines.
 - [TempMailGrab](https://tempmailgrab.com/api-docs) - Disposable email API for temporary inboxes, OTP extraction, verification links, and webhooks in Playwright, Cypress, and CI tests.
 - [Temp Mail 24](https://temp-mail24.com/) - Browser-based receive-only temporary inbox for permitted manual signup-flow testing.
 - [8½ Minute Mail](https://8m30mail.com/) - Receive-only temporary inbox for manual email verification testing, with an 8-minute-30-second default lifetime and no account required.
