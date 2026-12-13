@@ -177,6 +177,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Chromium Builds](https://github.com/holtdroid/chromium-builds) - Unofficial Chromium browser and Android WebView APKs for every milestone since 83, for x86_64 emulators and arm64 devices, to test a web page or a WebView app on a specific browser version. Open source (MIT or Apache-2.0).
 - [Selenia](https://github.com/penielny/selenia) - Open-source (MIT) Python library that finds Selenium elements from plain-English descriptions with a 24 MB model that runs on CPU. No LLM or API key; it raises an error instead of guessing when no element, or two elements, fit.
 - [TWD](https://twd.dev) - Open-source (MIT) in-browser test runner that runs frontend tests inside your real dev app, with a live sidebar and built-in API mocking. Works with React, Vue, Angular, Solid and more, and a CLI runs the same tests headlessly in CI.
+- [BrowserBox](https://browserbox.io/go/gh-awesome-testing?to=evaluate) - Commercial remote browser platform you run on your own hosts. Automated browser workflows run in a remote session, with an API for navigation, tabs and capture, and a person can take over the same session. Evaluation available.
 
 ### Test Execution Infrastructure
 - [progon](https://github.com/rebaseandpanic/progon) - A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
