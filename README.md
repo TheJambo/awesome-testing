@@ -192,6 +192,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 ### Test Management
 - [Gitoza](https://github.com/gitoza-io/gitoza) - Open-source desktop test and task management that stores tickets, wiki, cases, and runs as Markdown in Git.
 - [Kiwi TCMS](https://github.com/kiwitcms/Kiwi) - Open-source test case management.
+- [Open Quality Hub](https://github.com/saadfikri/OpenQualityHub) - Open-source self-hosted quality engineering and test management platform with multi-framework import (JUnit, Playwright, Cypress, TestNG, Maestro), flaky test detection, AI failure analysis, and release quality gates.
 - [qarunbook](https://qarunbook.com) - Free shared test runbook where testers record a pass or fail per platform with screenshots, and an issue marked fixed sends the check back for a retest.
 - [skipper](https://github.com/get-skipper/skipper) - Real-time test execution control via Google Spreadsheet, enabling instant toggle without code changes.
 - [TestLink](https://github.com/TestLinkOpenSourceTRMS/testlink-code) - Open-source test case management system.
