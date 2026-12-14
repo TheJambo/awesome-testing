@@ -228,6 +228,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Brume](https://github.com/brumeorg/Brume) - Copies a subset of a PostgreSQL database to a test environment, pseudonymizing personal data and keeping foreign keys valid.
 - [inbox-otp](https://github.com/stavares843/inbox-otp) - Open-source (MIT) library that waits for the email a test triggered in a local Mailpit or MailHog, or an IMAP mailbox, and returns the one-time code or link, with a Playwright fixture and Cypress commands.
 - [market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker) - Open-source (MIT) CLI, TypeScript library and GitHub Action that tests daily market data fixtures and feeds (OHLCV, splits, dividends, fundamentals) against 39 rules, scores them 0-100 with evidence, and exits non-zero when a gate fails.
+- [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - Open-source (MIT) Python CLI that checks C# MidpointRounding.ToEven vs SQL Server ROUND CSV invoice parity and verifies SHA-256/Ed25519 release evidence manifests offline.
 
 ### Browser Extensions & Utilities
 - [Anchor Browser](https://anchorbrowser.io) - Cloud browser infrastructure with built-in stealth and proxy rotation for automated testing at scale
