@@ -180,6 +180,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [TWD](https://twd.dev) - Open-source (MIT) in-browser test runner that runs frontend tests inside your real dev app, with a live sidebar and built-in API mocking. Works with React, Vue, Angular, Solid and more, and a CLI runs the same tests headlessly in CI.
 
 ### Test Execution Infrastructure
+- [bounty-verify](https://github.com/davghz/bounty-verify) - Python CLI that runs acceptance checks on a clean export of a Git commit and records the results in JSON.
 - [progon](https://github.com/rebaseandpanic/progon) - A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
 
 ### Test Report Diagnostics
