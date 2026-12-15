@@ -116,6 +116,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Image Diff](https://nutilz.com/image-diff) - Free, browser-based pixel diff tool for comparing two images and highlighting exactly what changed, with an adjustable sensitivity threshold. No upload, no sign-up.
 - [Lastest](https://lastest.cloud) - Visual regression testing for Playwright with AI flake triage and baseline review.
 - [pdf-snapshot-testing](https://github.com/adilsoncruz/pdf-snapshot-testing) - Visual snapshot testing library for PDFs on the JVM (Kotlin & Java / JUnit 5).
+- [PixelPermit](https://pixelpermit.de) - Visual regression review for Playwright screenshot tests in GitHub pull requests and GitLab merge requests.
 - [TestingBot](https://testingbot.com) - Supports automated, manual, and visual testing.
 - [UI Caliper](https://github.com/ShellMonster/ui-caliper) - Baseline-free visual layout and optical alignment analyzer for Web (Playwright), iOS, and Android that detects subtle pixel-rail drifts, spacing issues, overlaps, and contrast bugs via CLI or MCP.
 - [VisualCI](https://github.com/DocSpring/visualci) - Visual and snapshot testing for PDFs, screenshots and data snapshots, reviewed by coding agents over MCP.
