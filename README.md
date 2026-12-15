@@ -184,6 +184,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [progon](https://github.com/rebaseandpanic/progon) - A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
 
 ### Test Report Diagnostics
+- [CodeCoverageHub](https://github.com/cx-z/CodeCoverageHub) - Runtime coverage for iOS (LLVM) and Android (JaCoCo) manual testing, with centralized analysis, Web reports, and GitLab merge request diff coverage.
 - [coverage](https://github.com/xseman/coverage) - GitHub Action that compares LCOV and Go coverage reports against the base branch and posts per-file changes as a sticky PR comment.
 - [junit-collision-check](https://github.com/sunxiuguo/junit-collision-check) - Offline Python CLI that detects duplicate test identities and conflicting outcomes across JUnit XML reports before CI report ingestion.
 - [Playwright State Lens](https://github.com/aichance/business-ai-recipes/tree/main/tools/playwright-state-lens) - Experimental Playwright helper showing selected browser-storage field changes and step screenshots in one local HTML report.
