@@ -293,6 +293,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [VeriSpec](https://github.com/godikemahesh/verispec) - Spec-driven quality engineering framework that turns specifications into traceable test strategies, native test suites, and continuous release evidence.
 - [Time-Provider](https://github.com/jaenyf/time-provider) - JavaScript/TypeScript clock and timer injection with deterministic runtimes, so time-dependent tests run instantly and identically every time.
 - [Testence](https://github.com/kiselas/testence) - Browser testing framework that checks UI results against API state and saves the evidence in an HTML report.
+- [Migrate-Anything](https://github.com/Egecan33/migrate-anything) - Records what the old program, HTTP service or function returns, replays the same inputs against the rewrite and fails CI on any difference, shrunk to the smallest input that still shows it.
 
 ### Screen Recording & Session Replays
 - [Captura](https://github.com/MathewSachin/Captura) - Open-source video recording tool.
