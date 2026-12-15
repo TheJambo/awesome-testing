@@ -373,6 +373,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Awesome Performance Engineering](https://github.com/be-next/awesome-performance-engineering) - A curated collection of tools and resources for performance engineering, covering observability and performance testing.
 - [How They Test](https://github.com/abhivaikar/howtheytest) - A curated collection of public resources from tech companies on how they test their software and build a quality culture
 - [Awesome Behave](https://github.com/MathiasPaulenko/awesome-behave#readme) - A curated list of Behave resources, tools, and libraries for Python BDD.
+- [Awesome iOS Device Automation](https://github.com/viktor-svirsky/awesome-ios-device-automation) - Open-source tools for automating physical iPhones and iPads in tests, CI and AI agents, with real-device gotchas.
 
 ## QA and Testing Road Map
 - [How to start QA and Testing career](https://github.com/fityanos/Quality-Assurance-Road-Map) - A wide and rich list of strategies, topics, and skills that you need to start a career in software testing and automation.
