@@ -306,7 +306,6 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Xmind](http://www.xmind.net/) - Mind mapping tool for documenting test cases and strategies.
 
 ### Documentation Testing
-
 - [stranger-suite](https://github.com/RakTikoo/stranger-suite) - Tests whether a project's README and API docs work for a newcomer who has never seen the project.
 
 ### A/B Testing
