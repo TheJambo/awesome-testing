@@ -182,6 +182,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 
 ### Test Execution Infrastructure
 - [progon](https://github.com/rebaseandpanic/progon) - A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
+- [TestMu Embody](https://www.testmuai.com/embody/) - Real iPhones, real Android phones, Android emulators, Macs with the iOS Simulator and Linux desktops leased by the minute to AI agents through a hosted MCP server; the agent installs a build, drives the screen and reads device logs, and the machine is wiped after each lease.
 
 ### Test Report Diagnostics
 - [coverage](https://github.com/xseman/coverage) - GitHub Action that compares LCOV and Go coverage reports against the base branch and posts per-file changes as a sticky PR comment.
