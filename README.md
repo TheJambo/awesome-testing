@@ -341,7 +341,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [BBST Testing Courses](https://bbst.courses/bbst-testingeducation-materials/) - The famous Black Box Software Testing (BBST) courses are university level courses on Software Test Foundations, Bug Reporting and Test Design. These materials have been creative commons licensed for use by anyone. Includes articles, slides and video lectures.
 - [FrontRow](https://github.com/majdukovic/frontrow) - Open source React Native mobile app built as a hands on training surface for QA automation. Cross platform testIDs work across Maestro, Appium, Espresso and XCUITest, and a deep QA Debug Menu lets trainees force the failure modes that actually bite in production (4xx, 5xx, timeouts, offline, denied permissions, declined IAP, expired tokens) without flaky backends.
 - [QA-ace](https://qa-ace.com/en) - Free glossary covering multiple ISTQB certifications, certification guides, and an interactive exam simulator.
-- [CodeKru](https://tools.codekru.com/) - Hands-on Selenium (Java, Python), Playwright and REST Assured exercises that run in the browser on real Chrome and are checked instantly, plus free online Selenium and Playwright compilers. The first lessons of each course are free.
+- [CodeKru Selenium Practice Exercises](https://tools.codekru.com/selenium-learning) - Hands-on Selenium Java exercises that run in the browser on real Chrome and are checked instantly. Also has [Selenium Python](https://tools.codekru.com/selenium-python-learning), [Playwright](https://tools.codekru.com/playwright-learning) and [REST Assured](https://tools.codekru.com/restassured-learning) exercises. The first lessons of each course are free.
 
 ## Blogs
 - [Janet Gregory](http://janetgregory.ca/blog/)
