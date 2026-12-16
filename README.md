@@ -305,6 +305,10 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 ### Mind Mapping & Documentation
 - [Xmind](http://www.xmind.net/) - Mind mapping tool for documenting test cases and strategies.
 
+### Documentation Testing
+
+- [stranger-suite](https://github.com/RakTikoo/stranger-suite) - Tests whether a project's README and API docs work for a newcomer who has never seen the project.
+
 ### A/B Testing
 - [Kirro](https://kirro.io) - A/B testing tool with visual editor, Bayesian statistics, and GA4 conversion tracking.
 
