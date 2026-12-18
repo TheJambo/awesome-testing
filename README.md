@@ -298,7 +298,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [VeriSpec](https://github.com/godikemahesh/verispec) - Spec-driven quality engineering framework that turns specifications into traceable test strategies, native test suites, and continuous release evidence.
 - [Time-Provider](https://github.com/jaenyf/time-provider) - JavaScript/TypeScript clock and timer injection with deterministic runtimes, so time-dependent tests run instantly and identically every time.
 - [Testence](https://github.com/kiselas/testence) - Browser testing framework that checks UI results against API state and saves the evidence in an HTML report.
-- [9lives](https://github.com/Quality-Max/9lives-runner) - Runs a single Playwright Test spec across Chromium, Android and iOS Simulator using a shared API. Native drivers are experimental.
+- [9lives](https://github.com/Quality-Max/9lives-runner) - Share Playwright Test assertions across Chromium, Android and iOS Simulator without Appium. Native drivers are experimental.
 
 ### Screen Recording & Session Replays
 - [Captura](https://github.com/MathewSachin/Captura) - Open-source video recording tool.
