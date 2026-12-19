@@ -181,7 +181,8 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Chromium Builds](https://github.com/holtdroid/chromium-builds) - Unofficial Chromium browser and Android WebView APKs for every milestone since 83, for x86_64 emulators and arm64 devices, to test a web page or a WebView app on a specific browser version. Open source (MIT or Apache-2.0).
 - [Selenia](https://github.com/penielny/selenia) - Open-source (MIT) Python library that finds Selenium elements from plain-English descriptions with a 24 MB model that runs on CPU. No LLM or API key; it raises an error instead of guessing when no element, or two elements, fit.
 - [TWD](https://twd.dev) - Open-source (MIT) in-browser test runner that runs frontend tests inside your real dev app, with a live sidebar and built-in API mocking. Works with React, Vue, Angular, Solid and more, and a CLI runs the same tests headlessly in CI.
-
+- [UserB crash-test](https://github.com/userb-app/crash-test) - Open-source Playwright CLI and GitHub Action that opens a deployed web app on 11 viewports, taps every button outside forms and reports broken pages, mobile layout problems and secrets exposed to the browser, with an exit code for CI.
+  
 ### Test Execution Infrastructure
 - [apksim](https://apksim.dev) - Open-source (Apache-2.0) runner for Android instrumented tests (Espresso, Compose UI, UiAutomator) that needs no emulator: the app and its test APK run as one process on an Apple Silicon Mac, or in a Docker container on a Linux CI runner without KVM.
 - [progon](https://github.com/rebaseandpanic/progon) - A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
