@@ -349,6 +349,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [FrontRow](https://github.com/majdukovic/frontrow) - Open source React Native mobile app built as a hands on training surface for QA automation. Cross platform testIDs work across Maestro, Appium, Espresso and XCUITest, and a deep QA Debug Menu lets trainees force the failure modes that actually bite in production (4xx, 5xx, timeouts, offline, denied permissions, declined IAP, expired tokens) without flaky backends.
 - [QA-ace](https://qa-ace.com/en) - Free glossary covering multiple ISTQB certifications, certification guides, and an interactive exam simulator.
 - [CodeKru](https://tools.codekru.com/) - Hands-on Selenium (Java, Python), Playwright and REST Assured exercises that run in the browser on real Chrome and are checked instantly, plus free online Selenium and Playwright compilers. The first lessons of each course are free.
+- [QA & Software Testing for Beginners](https://itplaybook.org/courses/qa-for-beginners/index.html) - Text course with audio narration for people starting a QA career: test design techniques, test cases, bug reports, the testing process, web and API testing, how automation works, and interview preparation. Chapter 1 is free without an account.
 
 ## Blogs
 - [Janet Gregory](http://janetgregory.ca/blog/)
