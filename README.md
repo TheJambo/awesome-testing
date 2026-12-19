@@ -203,6 +203,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Testomatio](https://testomat.io/) - Modern TCMS allowing sync of manual and automated tests.
 - [wardenIQ](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
 - [workspace-qa-base](https://github.com/manu6691-creator/workspace-qa-base) - Open-source QA workspace that runs AI locally with Ollama, Qwen and Playwright MCP across the full testing flow, with a Windows setup guide and sample tests.
+- [n8n-nodes-testrail](https://github.com/oskerine/n8n-nodes-testrail) - Self-hosted n8n community node for creating TestRail runs from CI and pushing bulk results.
 
 ### Test Data Management
 - [TempMailGrab](https://tempmailgrab.com/api-docs) - Disposable email API for temporary inboxes, OTP extraction, verification links, and webhooks in Playwright, Cypress, and CI tests.
