@@ -242,6 +242,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [inbox-otp](https://github.com/stavares843/inbox-otp) - Open-source (MIT) library that waits for the email a test triggered in a local Mailpit or MailHog, or an IMAP mailbox, and returns the one-time code or link, with a Playwright fixture and Cypress commands.
 - [market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker) - Open-source (MIT) CLI, TypeScript library and GitHub Action that tests daily market data fixtures and feeds (OHLCV, splits, dividends, fundamentals) against 39 rules, scores them 0-100 with evidence, and exits non-zero when a gate fails.
 - [Mock Jutsu](https://github.com/altansayan/mock-jutsu-api) - Open-source generator of checksum-valid financial and identity test data (IBAN, card numbers, TCKN, ISIN) for Python, Java, REST API, CLI and JMeter.
+- [MockArc](https://mockarc.com/en/) - Free generators and validators for check-digit-valid test data: national IDs of 10 countries, VAT numbers of all 27 EU countries and IBANs for 89, plus the documented sandbox cards of 8 payment providers. No signup.
 
 ### Browser Extensions & Utilities
 - [Anchor Browser](https://anchorbrowser.io) - Cloud browser infrastructure with built-in stealth and proxy rotation for automated testing at scale
