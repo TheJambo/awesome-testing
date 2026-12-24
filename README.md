@@ -128,6 +128,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [VisualCI](https://github.com/DocSpring/visualci) - Visual and snapshot testing for PDFs, screenshots and data snapshots, reviewed by coding agents over MCP.
 - [recheck-web](https://github.com/retest/recheck-web) - Change comparison tool with Golden Masters and "unbreakable Selenium" tests.
 - [Sherlo](https://github.com/sherlo-io/sherlo) - Visual testing platform for React Native Storybook. Captures screenshots on iOS and Android simulators in the cloud and detects visual changes automatically.
+- [SightGuard](https://github.com/kentsmallt/sightguard-visionpsy) - Open-source Python CLI and browser demo for visual regression diffs (pixel diff, RMSE, blockwise SSIM, heatmap) plus deterministic WCAG 2.1 contrast, clipping and blank-region checks on UI screenshots.
 - [wopee.io](https://wopee.io/) - Autonomous visual regression testing platform.
 - [SmartUI by TestMu AI (formerly LambdaTest)](https://www.testmuai.com/visual-testing-tool/)- AI-Native Visual Testing Tool for Flawless UIs across browsers, apps, websites, and PDFs.
 - [CurlShot](https://curlshot.com) - Screenshot API for capturing baseline and comparison images of web pages in CI as PNG, JPEG, WebP or PDF, with full-page and CSS-selector element capture, device presets and ad/cookie-banner blocking. Free plan available.
