@@ -115,6 +115,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [OutageFence](https://github.com/jn6825rsr7-afk/outagefence) - Local HTTP fault-injection CLI by Slanta Cause that checks synthetic sensitive data against declared destination rules, with positive controls and offline reports.
 - [atrezzo](https://github.com/zeta92/atrezzo) - Claude Code plugin that serves API mocks as deterministic projections of one seeded data set and checks the rendered DOM against a YAML scenario.
 - [ChronoStack](https://github.com/Asmodeus14/ChronoStack) - Open-source CLI that moves time forward across a Docker Compose stack (Postgres, Redis and your services together, no code changes) to test trials, renewals, scheduled jobs and outages in virtual time, with scenarios, seeded simulated users and JUnit reports.
+- [TravelKit.dev Mock](https://github.com/travelkitdev/mock) - Open-source, keyless stateful mock sandboxes for 9 travel APIs (Expedia Rapid, Duffel, Hotelbeds, Booking.com, GetYourGuide, Apaleo, Airwallex, Rail Europe, Avis Budget) with deterministic failure scenarios (+12% price jump, sold out, 429/504), signed HMAC/SHA-512 webhooks, and an offline Node CLI (`@travelkit/mock-cli`).
 
 ### Visual Testing
 - [Fluxguard](https://fluxguard.com) - Screenshot pixel and DOM change comparisons.
