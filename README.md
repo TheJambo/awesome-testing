@@ -338,6 +338,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [dead-tests](https://github.com/dylanpulver/dead-tests) - Finds tests that never run or can never fail, across Python, Java, Kotlin, C#, PHP, Ruby, Go, Rust and JS/TS.
 - [stale-skips](https://github.com/stavares843/stale-skips) - Open-source (MIT) Playwright reporter and CLI that find skipped and fixme tests whose Jira, Linear or GitHub issue is already resolved, with static scanning for Jest, Vitest, Mocha and Cypress.
 - [GitBills](https://github.com/fitzss/gitbills) - Zero-dependency (MIT) CLI, GitHub Action, and Streamable-HTTP MCP server (`https://gitbills.com/mcp`) for PR security X-Ray (14-rule static preflight), `AGENTS.md` policy gating, and zero-network Linux `bwrap` fail-before/pass-after execution proofs.
+- [Incomplete-Fix Guard Action](https://github.com/Liebreich-Software/incomplete-fix-guard-action) - Zero-dependency (MIT) pure Python 3 stdlib GitHub Action that inspects PR diffs to catch security fixes applied in one place while missing from sibling routes, serializers, checks, or tests — zero external egress.
 
 
 ## Books
