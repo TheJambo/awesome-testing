@@ -364,6 +364,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [QA-ace](https://qa-ace.com/en) - Free glossary covering multiple ISTQB certifications, certification guides, and an interactive exam simulator.
 - [CodeKru](https://tools.codekru.com/) - Hands-on Selenium (Java, Python), Playwright and REST Assured exercises that run in the browser on real Chrome and are checked instantly, plus free online Selenium and Playwright compilers. The first lessons of each course are free.
 - [QuickSummit redirect regression exercise](https://quicksummit.net/migration-desk-demo/#recheck) - Compare two crawls of 500 URLs in a spreadsheet to find a new redirect error even though the failure count stays the same. Free ZIP with instructions, six CSVs and an answer key.
+- [What did the click prove?](https://hilling-cybersec.github.io/safecli/) - Practice spotting a wrong store, a link that became plain text and a website check taken before a release.
 
 ## Blogs
 - [Janet Gregory](http://janetgregory.ca/blog/)
