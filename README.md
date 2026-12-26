@@ -118,6 +118,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 
 ### Visual Testing
 - [Fluxguard](https://fluxguard.com) - Screenshot pixel and DOM change comparisons.
+- [FoldCheck](https://foldcheck.com/) - Free browser-based foldable phone website simulator and layout checker across 13 simulated profiles (52 postures) with a zero-dependency Node.js CLI.
 - [GoodLooks](https://github.com/dashcamio/goodlooks) - AI-powered visual validation for Playwright tests.
 - [Happo](https://happo.io) - Cross-browser screenshot and visual regression testing service, integrates with tools like Storybook, Playwright, and Cypress.
 - [Image Diff](https://nutilz.com/image-diff) - Free, browser-based pixel diff tool for comparing two images and highlighting exactly what changed, with an adjustable sensitivity threshold. No upload, no sign-up.
