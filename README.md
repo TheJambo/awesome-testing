@@ -134,6 +134,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [cloneproof](https://github.com/pcjansen09-max/cloneproof) - Scores how closely a website clone matches the original (pixels, layout, style, scroll motion) with Playwright and lists the exact differences.
 - [lookci](https://github.com/ychetra/lookci) - Open-source (Apache-2.0) CLI and MCP server for visual review of real iOS and Android app screens. It captures screens with Maestro, diffs them against baselines a person accepted, and flags accessibility issues.
 - [paprika3d](https://paprika3d.com) - Headless Chrome visual inspection, screenshot diffing, stepped-clock playtesting, and frame-time profiling for Three.js, React Three Fiber, and WebGL pages (CLI & MCP server).
+- [html-visual-compare](https://github.com/elfenomenokim/html-visual-compare) - Compares web pages or a reference image at multiple widths and marks changed regions with CSS selectors.
 
 ### UI & End-to-End Testing
 - [Polarity](https://www.polarity.so) - Full visual and desktop environments showcasing complete E2E testing for all UI/UX features. Generated you Playwright, Cypress, and other code for you as the test runs.
