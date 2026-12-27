@@ -193,6 +193,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [OpenDeviceRouter](https://github.com/QA-army/open-device-router) - Open-source (MIT) device and browser session router with reproducible GitHub Actions cold-boot and SDK session benchmarks plus verified teardown receipts.
 - [progon](https://github.com/rebaseandpanic/progon) - A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
 - [Testcontainers](https://github.com/testcontainers/testcontainers-java) - Library for integration tests that provides lightweight, throwaway instances of databases, message brokers, web browsers or anything else that can run in a Docker container.
+- [testweave](https://github.com/Subzero-005/testweave) - Open-source (Apache-2.0) CLI and GitHub Action that runs the tests of every project in a mixed repository (Jest, Vitest, Maven, Gradle, pytest) with one command and one report, down to the test cases of a single function.
 
 ### Test Report Diagnostics
 - [coverage](https://github.com/xseman/coverage) - GitHub Action that compares LCOV and Go coverage reports against the base branch and posts per-file changes as a sticky PR comment.
