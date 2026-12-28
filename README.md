@@ -348,6 +348,9 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Incomplete-Fix Guard Action](https://github.com/Liebreich-Software/incomplete-fix-guard-action) - Zero-dependency (MIT) pure Python 3 stdlib GitHub Action that inspects PR diffs to catch security fixes applied in one place while missing from sibling routes, serializers, checks, or tests — zero external egress.
 
 
+### Property-Based Testing & Fuzzing
+- [coag](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaign engine for Blood.
+
 ## Books
 - [The Scrum Field Guide, Agile advice for your first year and beyond](https://amzn.to/2OERKEm) - Why you might want to move your company to Agile and great practical advice on how to do it.
 - [Agile Testing: A Practical Guide](https://amzn.to/2n1K2aG) - A how to guide for those looking to transition to an Agile as a tester and also how the authors work on their Agile teams.
