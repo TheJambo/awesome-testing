@@ -347,9 +347,9 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [GitBills](https://github.com/fitzss/gitbills) - Zero-dependency (MIT) CLI, GitHub Action, and Streamable-HTTP MCP server (`https://gitbills.com/mcp`) for PR security X-Ray (14-rule static preflight), `AGENTS.md` policy gating, and zero-network Linux `bwrap` fail-before/pass-after execution proofs.
 - [Incomplete-Fix Guard Action](https://github.com/Liebreich-Software/incomplete-fix-guard-action) - Zero-dependency (MIT) pure Python 3 stdlib GitHub Action that inspects PR diffs to catch security fixes applied in one place while missing from sibling routes, serializers, checks, or tests — zero external egress.
 
-
 ### Property-Based Testing & Fuzzing
 - [coag](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaign engine for Blood.
+
 
 ## Books
 - [The Scrum Field Guide, Agile advice for your first year and beyond](https://amzn.to/2OERKEm) - Why you might want to move your company to Agile and great practical advice on how to do it.
