@@ -205,6 +205,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Playwright State Lens](https://github.com/aichance/business-ai-recipes/tree/main/tools/playwright-state-lens) - Experimental Playwright helper showing selected browser-storage field changes and step screenshots in one local HTML report.
 - [pytest-glow-report](https://github.com/godhiraj-code/pytest-glow-report) - Open source (MIT) pytest plugin that writes HTML and JSON reports and keeps run history in SQLite.
 - [Qiayan Playwright Retry Report](https://tools.qiayanai.com/tools/playwright-retry-report/) - Converts a Playwright JSON report to CSV with each test's attempt sequence, outcome and total duration.
+- [SpecToWord](https://www.npmjs.com/package/spectoword) - Converts Playwright Test JSON reports into editable Word documents for client sign-off.
 - [Supercov](https://github.com/supercorp-ai/supercov) - Open source (MIT) per-test line, branch and MC/DC coverage and mutation testing for the test command a project already runs, in eight languages.
 - [Tolkira](https://github.com/Silasoa/tolkira) - Offline single-file HTML reports for Cucumber legacy JSON, Messages, JUnit XML and Playwright JSON.
 
