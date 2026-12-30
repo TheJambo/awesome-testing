@@ -212,6 +212,8 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Supercov](https://github.com/supercorp-ai/supercov) - Open source (MIT) per-test line, branch and MC/DC coverage and mutation testing for the test command a project already runs, in eight languages.
 - [Tolkira](https://github.com/Silasoa/tolkira) - Offline single-file HTML reports for Cucumber legacy JSON, Messages, JUnit XML and Playwright JSON.
 
+- [BloodClot](https://github.com/z99wE/BloodClot) - Offline native CLI and GitHub Action that groups failures, diffs baselines and reconciles ordered retries across JUnit XML, Go, Vitest and Playwright reports, with redaction and CI gates.
+
 ### Test Management
 - [Gitoza](https://github.com/gitoza-io/gitoza) - Open-source desktop test and task management that stores tickets, wiki, cases, and runs as Markdown in Git.
 - [Kiwi TCMS](https://github.com/kiwitcms/Kiwi) - Open-source test case management.
