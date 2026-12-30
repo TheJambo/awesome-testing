@@ -119,6 +119,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [atrezzo](https://github.com/zeta92/atrezzo) - Claude Code plugin that serves API mocks as deterministic projections of one seeded data set and checks the rendered DOM against a YAML scenario.
 - [ChronoStack](https://github.com/Asmodeus14/ChronoStack) - Open-source CLI that moves time forward across a Docker Compose stack (Postgres, Redis and your services together, no code changes) to test trials, renewals, scheduled jobs and outages in virtual time, with scenarios, seeded simulated users and JUnit reports.
 - [failsweep](https://github.com/OMD-123/failsweep) - Open-source, dependency-free Go CLI that proxies your existing integration tests to a real Postgres database and fails one call at a time (dropped connection, lost commit reply, timeout) to find duplicate writes, lost data, crashes and hangs, without any new tests or mocks.
+- [outage-proof](https://github.com/YanpengQi7/outage-proof) - Open-source CLI and GitHub Action for Node.js web apps that finds the services an app connects to, makes each one refuse connections or go silent, and reports crashes, stuck requests, damage to unrelated endpoints and shutdowns that never finish, without code changes.
 
 ### Visual Testing
 - [Fluxguard](https://fluxguard.com) - Screenshot pixel and DOM change comparisons.
