@@ -377,6 +377,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [CodeKru](https://tools.codekru.com/) - Hands-on Selenium (Java, Python), Playwright and REST Assured exercises that run in the browser on real Chrome and are checked instantly, plus free online Selenium and Playwright compilers. The first lessons of each course are free.
 - [QuickSummit redirect regression exercise](https://quicksummit.net/migration-desk-demo/#recheck) - Compare two crawls of 500 URLs in a spreadsheet to find a new redirect error even though the failure count stays the same. Free ZIP with instructions, six CSVs and an answer key.
 - [Document Boundary](https://nobrainer.tech/free/#free-s3) - Free exercise in checking that an instruction hidden in a fictional support ticket is treated as data, using Node.js and no AI model.
+- [Testing retries after approval](https://agentparts.dev/guides/agent-frameworks/#approval-replay) - Restart a Python worker after a mock inbox saves a reply, replay the approval and check for duplicate or missing messages.
 
 ## Blogs
 - [Janet Gregory](http://janetgregory.ca/blog/)
