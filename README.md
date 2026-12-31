@@ -63,6 +63,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [VibeRaven](https://github.com/ohad6k/VibeRaven) - Open-source CLI that checks Supabase migrations for missing RLS and grants, and replays two concurrent requests on a fresh PostgreSQL to reproduce a bug and confirm its fix.
 - [PermissionProof](https://github.com/uniqueopensource/permissionproof) - Compares authorization rules with test evidence from the UI, API, and database.
 - [BotRange](https://github.com/WebDecoy/botrange) - Open-source CLI that requests your pages as five automated visitors, from curl to automated Chrome, and reports which ones your bot defenses allowed or blocked, with an exit code for CI.
+- [Sumlator Security Audit](https://github.com/sumlator/sumlator-security-audit) - Open-source MIT GitHub Action, CLI, and 20-tool MCP server for passive HTTP security header, TLS/SSL, SPF/DMARC/DNSSEC/CAA, and web CVE auditing with SARIF 2.1.0 CI reporting.
 
 ### AI & LLM Testing
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Open-source framework for testing and red teaming LLM applications. Compare prompts, test RAG architectures, run multi-turn adversarial attacks, and catch security vulnerabilities with CI/CD integration.
