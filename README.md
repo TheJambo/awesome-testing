@@ -104,6 +104,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Pragmatic Testing](https://github.com/ivan-magda/pragmatic-testing-skill) - Open-source (MIT) skill that helps coding agents decide which unit tests to write, keep or remove.
 - [AI Agent Testing Checklist](https://szymonpaluch.com/ai-agent-testing) - Free browser worksheet for manual acceptance tests of chatbots and AI agents. Record results to prioritise retests.
 - [Agent VCR](https://github.com/ajayvnkt/agent-vcr) - Tests context summaries by removing one fact at a time and reporting which omissions change the agent’s subsequent tool calls.
+- [cassette-fetch](https://github.com/vovanmix-oss/cassette-fetch) - Zero-dependency `fetch` VCR cassette recorder, secret redactor, and deterministic offline test replayer for streaming LLM SSE, MCP Streamable-HTTP, and NDJSON endpoints.
 
 ### Service Virtualization
 - [Beeceptor](https://beeceptor.com/) - Easy to use no-code mock servers for service virtualization. Rest, SOAP, GraphQL supported. Create an API mock server from OpenAPI Specification or Postman collection.
