@@ -332,6 +332,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Ghostframe Replay](https://github.com/zakariagharzouli/project-ghostframe) - A screenshot that replays its own steps: clicks, timings and notes are encoded in a strip of pixels at the bottom of a JPEG, then replayed in the browser, with no account. MIT.
 - [PR Preview](https://www.pr-preview.com/) - MCP for Claude Code that drives your web app in a headed browser and records before/after demo videos of a pull request as MP4 or GIF.
 - [rrweb](https://github.com/rrweb-io/rrweb) - Records the DOM and user interactions as a typed JSON event stream and replays them pixel-perfect.
+- [TapCap](https://tapcap.dev) - Visualizes every touch an automated test makes in a native iOS or Android app, and records it as a video, so you can see where a test tapped when it fails. Works with Maestro, XCUITest, Espresso, and UI Automator.
 
 ### Mind Mapping & Documentation
 - [Xmind](http://www.xmind.net/) - Mind mapping tool for documenting test cases and strategies.
