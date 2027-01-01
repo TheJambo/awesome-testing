@@ -28,6 +28,18 @@ delay:
 # 2027-01-04: recovered -> drop these lines + confirm green; confirmed moved
 # -> update README URL; verified dead -> remove entry. Manual audits MUST
 # catch a true death (CI no longer will for this host).
+# 8m30mail.com — origin bot-throttle, NOT dead: responds valid HTTP/2 429
+# with headers from every probe vantage (browser UAs 07:50-08:21Z, and all
+# four attempts 1-4 of push run 53108953995 on 5608428a, 07:48-08:16Z),
+# while the same checker passed it ✅ [200] ~5h earlier on run
+# 53073250918 (ddd816c7). A disposable-mail service deliberately rate-
+# limits automated traffic; 429 != dead per the skill's own doctrine and
+# reruns cannot fix origin-side throttling. Exempting restores the green
+# gate signal (the 12-error attempt 2 set — Amazon 503s + 4 ETIMEDOUTs —
+# was CI-side noise: every host returned ✅ on attempts 3-4, so only
+# 8m30mail is persistent). Revisit: drop
+# these lines once runner fetches go green again — manual audits MUST
+# catch a true death (CI no longer will for this host).
 ignore:
   urls:
     - https://kerno.io/
@@ -36,3 +48,5 @@ ignore:
     - https://temp-mail24.com/*
     - https://drengr.dev/
     - https://drengr.dev/*
+    - https://8m30mail.com/
+    - https://8m30mail.com/*
