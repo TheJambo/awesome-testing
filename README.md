@@ -133,6 +133,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Lastest](https://lastest.cloud) - Visual regression testing for Playwright with AI flake triage and baseline review.
 - [pdf-snapshot-testing](https://github.com/adilsoncruz/pdf-snapshot-testing) - Visual snapshot testing library for PDFs on the JVM (Kotlin & Java / JUnit 5).
 - [TestingBot](https://testingbot.com) - Supports automated, manual, and visual testing.
+- [Thinrule](https://github.com/Thinrule/thinrule) - Local 2D UI review board beside localhost with side-by-side 390px/1440px screens, anchored feedback threads, deterministic layout checks, and MCP handoff for coding agents.
 - [UI Caliper](https://github.com/ShellMonster/ui-caliper) - Baseline-free visual layout and optical alignment analyzer for Web (Playwright), iOS, and Android that detects subtle pixel-rail drifts, spacing issues, overlaps, and contrast bugs via CLI or MCP.
 - [VisualCI](https://github.com/DocSpring/visualci) - Visual and snapshot testing for PDFs, screenshots and data snapshots, reviewed by coding agents over MCP.
 - [recheck-web](https://github.com/retest/recheck-web) - Change comparison tool with Golden Masters and "unbreakable Selenium" tests.
