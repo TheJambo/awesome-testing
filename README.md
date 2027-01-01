@@ -126,6 +126,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [cloudemu](https://github.com/stackshy/cloudemu) - Run local emulators for AWS, Azure, GCP, OCI and Kubernetes in a single open-source tool for offline integration tests, CI pipelines, and demos without cloud accounts.
 
 ### Visual Testing
+- [Browser QA Toolkit](https://github.com/romareddragon/browser-qa-toolkit) - Replays a browser flow at five viewport sizes and reports visual changes, layout overflow and covered controls.
 - [Fluxguard](https://fluxguard.com) - Screenshot pixel and DOM change comparisons.
 - [GoodLooks](https://github.com/dashcamio/goodlooks) - AI-powered visual validation for Playwright tests.
 - [Happo](https://happo.io) - Cross-browser screenshot and visual regression testing service, integrates with tools like Storybook, Playwright, and Cypress.
