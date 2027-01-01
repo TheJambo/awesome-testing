@@ -16,8 +16,22 @@ delay:
 # challenge; exempting restores the gate signal. Revisit: drop these lines
 # once runner fetches go green again — manual audits must catch a true
 # death (CI no longer will for this host).
+# kerno.io — VENDOR DNS INCIDENT, entry kept, NOT live-verified (unlike the two
+# hosts above, the site is currently unreachable from every vantage: DoH
+# SERVFAIL at Cloudflare+Google, curl exit 6, CI EAI_AGAIN; registry delegation
+# points at 4 Route 53 NS that REFUSED = hosted zone deleted ~2026-12-30 20:06Z
+# while RDAP shows the domain paid to 2028 + transfer-locked and the vendor
+# demonstrably active (os-factory/har pushed 78min after the incident).
+# Exempted to un-red master (~10 consecutive 404-links reds, gate signal
+# degraded) per rubric not-dead doctrine (3-for-3 same-class recoveries).
+# Vendor notified via os-factory/har#882 (2027-01-01). Re-probe checkpoint
+# 2027-01-04: recovered -> drop these lines + confirm green; confirmed moved
+# -> update README URL; verified dead -> remove entry. Manual audits MUST
+# catch a true death (CI no longer will for this host).
 ignore:
   urls:
+    - https://kerno.io/
+    - https://kerno.io/*
     - https://temp-mail24.com/
     - https://temp-mail24.com/*
     - https://drengr.dev/
