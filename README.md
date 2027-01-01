@@ -211,6 +211,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [CoverWhy](https://github.com/shoubhitroy-create/coverwhy) - Checks for changes in excluded lines between coverage.py reports, so you can see when coverage goes up without testing more code.
 - [flaky-quarantine](https://github.com/nathaniel-bishop/flaky-quarantine) - Open-source (MIT) GitHub Action and CLI that finds flaky tests from JUnit XML reports and quarantines them, keeping its state on a Git branch instead of a server.
 - [junit-collision-check](https://github.com/sunxiuguo/junit-collision-check) - Offline Python CLI that detects duplicate test identities and conflicting outcomes across JUnit XML reports before CI report ingestion.
+- [JUnitShift](https://github.com/anuarkaldybayev-glitch/junitshift) - Compares JUnit XML snapshots to flag missing tests, new failures and Surefire retries in CI or an offline HTML report.
 - [Playwright State Lens](https://github.com/aichance/business-ai-recipes/tree/main/tools/playwright-state-lens) - Experimental Playwright helper showing selected browser-storage field changes and step screenshots in one local HTML report.
 - [pytest-glow-report](https://github.com/godhiraj-code/pytest-glow-report) - Open source (MIT) pytest plugin that writes HTML and JSON reports and keeps run history in SQLite.
 - [Qiayan Playwright Retry Report](https://tools.qiayanai.com/tools/playwright-retry-report/) - Converts a Playwright JSON report to CSV with each test's attempt sequence, outcome and total duration.
