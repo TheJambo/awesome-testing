@@ -104,6 +104,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Pragmatic Testing](https://github.com/ivan-magda/pragmatic-testing-skill) - Open-source (MIT) skill that helps coding agents decide which unit tests to write, keep or remove.
 - [AI Agent Testing Checklist](https://szymonpaluch.com/ai-agent-testing) - Free browser worksheet for manual acceptance tests of chatbots and AI agents. Record results to prioritise retests.
 - [Agent VCR](https://github.com/ajayvnkt/agent-vcr) - Tests context summaries by removing one fact at a time and reporting which omissions change the agent’s subsequent tool calls.
+* [vitest-mcp-conformance](https://github.com/vovanmix-oss/vitest-mcp-conformance) - Vitest conformance harness and GitHub Action for auditing Model Context Protocol (MCP) servers.
 
 ### Service Virtualization
 - [Beeceptor](https://beeceptor.com/) - Easy to use no-code mock servers for service virtualization. Rest, SOAP, GraphQL supported. Create an API mock server from OpenAPI Specification or Postman collection.
@@ -216,6 +217,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Qiayan Playwright Retry Report](https://tools.qiayanai.com/tools/playwright-retry-report/) - Converts a Playwright JSON report to CSV with each test's attempt sequence, outcome and total duration.
 - [Supercov](https://github.com/supercorp-ai/supercov) - Open source (MIT) per-test line, branch and MC/DC coverage and mutation testing for the test command a project already runs, in eight languages.
 - [Tolkira](https://github.com/Silasoa/tolkira) - Offline single-file HTML reports for Cucumber legacy JSON, Messages, JUnit XML and Playwright JSON.
+* [pytest-ctrf-report](https://github.com/vovanmix-oss/pytest-ctrf-report) - Pytest plugin generating standard CTRF JSON, SARIF, and Markdown step-summary test reports for pytest 8/9.
 
 ### Test Management
 - [Gitoza](https://github.com/gitoza-io/gitoza) - Open-source desktop test and task management that stores tickets, wiki, cases, and runs as Markdown in Git.
