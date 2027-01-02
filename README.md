@@ -105,6 +105,8 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [AI Agent Testing Checklist](https://szymonpaluch.com/ai-agent-testing) - Free browser worksheet for manual acceptance tests of chatbots and AI agents. Record results to prioritise retests.
 - [Agent VCR](https://github.com/ajayvnkt/agent-vcr) - Tests context summaries by removing one fact at a time and reporting which omissions change the agent’s subsequent tool calls.
 
+- [free-ai-tools-collection](https://github.com/lih496242/free-ai-tools-collection) - Open-source guardrail tools for LLM and API failures that do not throw errors, fault-injection tested with 632 tests and runnable browser demos.
+
 ### Service Virtualization
 - [Beeceptor](https://beeceptor.com/) - Easy to use no-code mock servers for service virtualization. Rest, SOAP, GraphQL supported. Create an API mock server from OpenAPI Specification or Postman collection.
 - [Buggregator](https://github.com/buggregator/server) - Local debugging server with a mock server (OpenAPI import), HTTP request capture and a fake SMTP server whose API waits for an email and extracts one-time codes.
