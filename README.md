@@ -104,7 +104,6 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Pragmatic Testing](https://github.com/ivan-magda/pragmatic-testing-skill) - Open-source (MIT) skill that helps coding agents decide which unit tests to write, keep or remove.
 - [AI Agent Testing Checklist](https://szymonpaluch.com/ai-agent-testing) - Free browser worksheet for manual acceptance tests of chatbots and AI agents. Record results to prioritise retests.
 - [Agent VCR](https://github.com/ajayvnkt/agent-vcr) - Tests context summaries by removing one fact at a time and reporting which omissions change the agent’s subsequent tool calls.
-
 - [free-ai-tools-collection](https://github.com/lih496242/free-ai-tools-collection) - Open-source guardrail tools for LLM and API failures that do not throw errors, fault-injection tested with 632 tests and runnable browser demos.
 
 ### Service Virtualization
