@@ -305,6 +305,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Locust Kubernetes Operator](https://github.com/AbdelrhmanHamouda/locust-k8s-operator) - Run distributed Locust load tests on Kubernetes with a LocustTest CRD.
 - [check-proxy-tax](https://github.com/600me/check-proxy-tax) - Zero-dependency CLI that samples a URL concurrently, then reports the 403 retry tax: usable-response rate and effective cost per 1,000 usable responses instead of the nominal per-1,000 price.
 - [MiniPerf](https://github.com/MaxoPerf/miniperf) - Runs JMeter, k6, Gatling and Locust load tests from one YAML format and CLI, with shared pass/fail criteria.
+- [ScrollCadence](https://github.com/coderpan/ScrollCadence) - Zero-dependency open-source (MIT) Swift 6 library and CLI (`cadence-demo`) for measuring and diagnosing macOS AppKit scroll-input event cadence and frame-interval jitter.
 
 ### Web3 & Blockchain Testing
 - [Cannon](https://usecannon.com/) - Continuous configuration automation for Ethereum.
