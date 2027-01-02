@@ -359,6 +359,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [stale-skips](https://github.com/stavares843/stale-skips) - Open-source (MIT) Playwright reporter and CLI that find skipped and fixme tests whose Jira, Linear or GitHub issue is already resolved, with static scanning for Jest, Vitest, Mocha and Cypress.
 - [GitBills](https://github.com/fitzss/gitbills) - Zero-dependency (MIT) CLI, GitHub Action, and Streamable-HTTP MCP server (`https://gitbills.com/mcp`) for PR security X-Ray (14-rule static preflight), `AGENTS.md` policy gating, and zero-network Linux `bwrap` fail-before/pass-after execution proofs.
 - [Incomplete-Fix Guard Action](https://github.com/Liebreich-Software/incomplete-fix-guard-action) - Zero-dependency (MIT) pure Python 3 stdlib GitHub Action that inspects PR diffs to catch security fixes applied in one place while missing from sibling routes, serializers, checks, or tests — zero external egress.
+- [loop-harness](https://github.com/CaskeyCoding/loop-harness) - Open-source (MIT) Python CLI whose `verdict-axioms` command audits a git diff and reports deleted tests, added skips, always-true assertions and a net loss of assertions in Python, JavaScript and TypeScript.
 
 ### Property-Based Testing & Fuzzing
 - [coag](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaign engine for Blood.
