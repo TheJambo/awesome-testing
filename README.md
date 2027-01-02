@@ -259,6 +259,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Mock Jutsu](https://github.com/altansayan/mock-jutsu-api) - Open-source generator of checksum-valid financial and identity test data (IBAN, card numbers, TCKN, ISIN) for Python, Java, REST API, CLI and JMeter.
 - [Email Validation test addresses](https://email-validation.org/docs/test-addresses/) - Fixed synthetic email addresses and expected status, reason and action for signup and integration tests, with zero-credit sandbox requests and no mail-server contact; requires a valid API key.
 - [LocIn CLI pseudo](https://github.com/LocIn-AI/locin-cli#pseudo) - Generates a lengthened, accented and a right-to-left pseudo-locale file from one JSON dictionary, keeping placeholders and plural branches, for CI tests through the app's own i18next setup. Runs offline with no account, and repeat runs are byte-identical.
+- [danetestowe.eu](https://danetestowe.eu/en/) - Free browser-based generator and validator of Polish test data (PESEL, NIP, REGON, IBAN, KSeF and 27 other types) with valid check digits, edge cases and CSV, JSON and SQL export. No signup.
 
 ### Browser Extensions & Utilities
 - [Anchor Browser](https://anchorbrowser.io) - Cloud browser infrastructure with built-in stealth and proxy rotation for automated testing at scale
